@@ -1,0 +1,2 @@
+Body Size,Entry Time,Exit Time,Entry Spot,Exit Spot,Entry Price,Exit Price,PnL,Right,Strike,Expiry,ExitReason,IsMissing,Contracts,ProductId,Symbol,PremiumINR_per_contract,PnL_INR,EntryCandleOpen,EntryCandleHigh,EntryCandleLow,EntryCandleClose
+0.7999999999999545,2026-12-13 05:15:01,2026-12-13 10:15:01,1456.94,1473.98,58.2,73.5,15.3,CE,1400.0,13DEC2026,TARGET,FALSE,49,170620,C-ETH-1400-131226,51.22,659.74,1448.7,1450.25,1445.45,1449.5

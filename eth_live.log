@@ -1,0 +1,92 @@
+[eth_live] 2026-12-13T07:30:02.026036+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=66.70 ret=14.60% spot=1467.02
+[telegram skipped] ETH: Trail -> 1462.22, best 1467.02
+[trail] stop 1453.57 -> 1462.22
+[hold] C-ETH-1400-131226 @ 66.70
+[eth_live] result=holding
+[eth_live] 2026-12-13T07:45:03.608491+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=66.90 ret=14.95% spot=1467.49
+[telegram skipped] ETH: Trail -> 1462.69, best 1467.49
+[trail] stop 1462.22 -> 1462.69
+[hold] C-ETH-1400-131226 @ 66.90
+[eth_live] result=holding
+[eth_live] 2026-12-13T08:00:03.877957+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=68.80 ret=18.21% spot=1469.12
+[telegram skipped] ETH: Trail -> 1464.32, best 1469.12
+[trail] stop 1462.69 -> 1464.32
+[hold] C-ETH-1400-131226 @ 68.80
+[eth_live] result=holding
+[eth_live] 2026-12-13T08:15:03.394587+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=69.20 ret=18.90% spot=1469.60
+[telegram skipped] ETH: Trail -> 1464.80, best 1469.60
+[trail] stop 1464.32 -> 1464.80
+[hold] C-ETH-1400-131226 @ 69.20
+[eth_live] result=holding
+[eth_live] 2026-12-13T08:30:02.055529+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=70.30 ret=20.79% spot=1470.72
+[telegram skipped] ETH: Trail -> 1465.92, best 1470.72
+[trail] stop 1464.80 -> 1465.92
+[hold] C-ETH-1400-131226 @ 70.30
+[eth_live] result=holding
+Traceback (most recent call last):
+  File "/Users/ganesh/Projects/delta-intuitive/delta_intuitive_live.py", line 942, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/ganesh/Projects/delta-intuitive/delta_intuitive_live.py", line 889, in main
+    cfg = Config()
+          ^^^^^^^^
+  File "/Users/ganesh/Projects/delta-intuitive/delta_intuitive_live.py", line 114, in __init__
+    self.candle_min_pct = _env_float("ETH_CANDLE_MIN_PCT")
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: _env_float() missing 1 required positional argument: 'default'
+[eth_live] 2026-12-13T09:00:02.178445+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=71.20 ret=22.34% spot=1471.68
+[hold] C-ETH-1400-131226 @ 71.20
+[eth_live] result=holding
+[eth_live] 2026-12-13T09:15:02.369357+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=72.40 ret=24.40% spot=1472.85
+[trail] stop 1467.13 -> 1468.05
+[hold] C-ETH-1400-131226 @ 72.40
+[eth_live] result=holding
+[eth_live] 2026-12-13T09:30:02.050659+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=70.60 ret=21.31% spot=1471.08
+[hold] C-ETH-1400-131226 @ 70.60
+[eth_live] result=holding
+[eth_live] 2026-12-13T09:45:02.146937+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=70.90 ret=21.82% spot=1471.41
+[hold] C-ETH-1400-131226 @ 70.90
+[eth_live] result=holding
+[eth_live] 2026-12-13T10:00:01.298730+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=71.60 ret=23.02% spot=1472.21
+[hold] C-ETH-1400-131226 @ 71.60
+[eth_live] result=holding
+[eth_live] 2026-12-13T10:15:01.850993+05:30 live=False TARGET=25.00% TRAIL_MULT=1 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m DAILY_ONLY_24x7
+[manage] C-ETH-1400-131226 entry=58.20 mark=73.50 ret=26.29% spot=1473.98
+[exit] TARGET C-ETH-1400-131226 @ 73.50
+[dry-run] would sell 49 x C-ETH-1400-131226 @ 73.50 (TARGET)
+[eth_live] result=exited_TARGET
+Traceback (most recent call last):
+  File "/Users/ganesh/Projects/delta-intuitive/delta_intuitive_live.py", line 12, in <module>
+    from dotenv import load_dotenv
+ModuleNotFoundError: No module named 'dotenv'
+[eth_live] 2026-12-13T10:45:01.904671+05:30 live=False TARGET=25.00% TRAIL_MULT=1.0 CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 MAX_CONTRACTS=100 FLAT=17:15 ENTRY_CUTOFF=15:30 EXPIRY=17:30 BUFFER=30m
+[entry] prev candle O=1448.10 H=1448.60 L=1443.40 C=1443.90 body=4.20 filter 0.72..1.88
+[eth_live] result=body_filter_fail
+[delta_intuitive_live] 2026-12-13T11:00:02.111418+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1443.90 H=1447.95 L=1443.10 C=1444.00 body=0.10 filter 0.72..1.88
+[delta_intuitive_live] result=body_filter_fail
+[delta_intuitive_live] 2026-12-13T11:15:01.978896+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1444.05 H=1445.70 L=1439.45 C=1442.55 body=1.50 filter 0.72..1.88
+[delta_intuitive_live] result=no_contract
+[delta_intuitive_live] 2026-12-13T11:30:01.968126+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1442.75 H=1444.50 L=1438.15 C=1442.45 body=0.30 filter 0.72..1.88
+[delta_intuitive_live] result=body_filter_fail
+[delta_intuitive_live] 2026-12-13T11:45:02.522596+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1442.55 H=1451.85 L=1441.60 C=1451.35 body=8.80 filter 0.73..1.89
+[delta_intuitive_live] result=body_filter_fail
+[delta_intuitive_live] 2026-12-13T12:00:02.052877+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1451.25 H=1453.20 L=1447.90 C=1448.15 body=3.10 filter 0.72..1.88
+[delta_intuitive_live] result=body_filter_fail
+[delta_intuitive_live] 2026-12-13T12:15:01.696664+05:30 live=False TARGET=25.00% CANDLE=0.050%..0.130% STRIKE_STEP=50 ITM=50 PREMIUM/TRADE=Rs.2500 CAPITAL=Rs.25000 FLAT=17:15 CUTOFF=15:30 EXPIRY=17:30
+[entry] prev candle O=1448.15 H=1449.70 L=1445.10 C=1447.35 body=0.80 filter 0.72..1.88
+[delta_intuitive_live] result=no_contract

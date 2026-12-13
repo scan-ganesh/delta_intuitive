@@ -1,0 +1,15 @@
+gcloud run deploy eth-live-runner \
+  --source . \
+  --region asia-south1 \
+  --service-account 795383211266-compute@developer.gserviceaccount.com \
+  --no-allow-unauthenticated \
+  --min-instances 0 \
+  --max-instances 1 \
+  --memory 512Mi \
+  --cpu 1 \
+  --timeout 120 \
+  --network trading-vpc-network \
+  --subnet trading-subnet-mumbai \
+  --vpc-egress all-traffic \
+  --set-secrets "DELTA_API_KEY=DELTA_API_KEY:latest,DELTA_API_SECRET=DELTA_API_SECRET:latest,TELEGRAM_FROM=TELEGRAM_FROM:latest" \
+  --set-env-vars "DELTA_LIVE=0,STORAGE_BACKEND=firestore,ETH_TARGET_PCT=0.25,ETH_CANDLE_MIN_PCT=0.05,ETH_CANDLE_MAX_PCT=0.13,ETH_STRIKE_STEP=50.0,ETH_ITM_OFFSET=50.0,ETH_CONTRACT_SIZE=0.01,ETH_CAPITAL_INR=25000.0,ETH_PREMIUM_PER_TRADE_INR=2500.0,ETH_MAX_CONTRACTS=100,ETH_USDINR=88.0,ETH_ENTRY_CUTOFF_TIME=15:30,ETH_FLAT_TIME=17:15,ETH_EXPIRY_BUFFER_MIN=30.0,ETH_MIN_HOURS_TO_EXPIRY=2.0,ETH_ORDER_TYPE=limit_order,ETH_SLIPPAGE_PCT=2.0,TELEGRAM_TO=743205101"

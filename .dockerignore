@@ -1,0 +1,12 @@
+.env
+*.csv
+*.json
+*.log
+gcommands.txt
+uv.lock
+.git
+.gitignore
+.dockerignore
+__pycache__/
+.venv/
+.python-version

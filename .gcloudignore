@@ -1,0 +1,9 @@
+.env
+.env.*
+state_eth.json
+eth_live_trades.csv
+*.pyc
+__pycache__/
+.git/
+.venv/
+.python-version
