@@ -416,15 +416,15 @@ def _enter_trade(cfg: Config, client: DeltaClient, state_store: JsonStateStore, 
                 notify(f"ETH live: ENTRY FAILED {symbol}")
                 return "entry_failed"
             fill_price = None
-            for _ in range(6):
-                time.sleep(5)
+            for _ in range(8):
                 st = client.get_order(int(order["id"]))
                 if st and st.get("state") == "closed":
                     fill_price = _safe_float(st.get("average_fill_price")) or limit
                     break
+                time.sleep(5)
             if fill_price is None:
-                client.cancel_order(int(order["id"]), product_id)
-                notify(f"ETH live: entry limit not filled in 30s, cancelled {symbol}")
+                #client.cancel_order(int(order["id"]), product_id)
+                notify(f"ETH live: entry limit not filled in 40s, verify it manually {symbol}")
                 return "entry_not_filled"
             entry_price = fill_price
     else:

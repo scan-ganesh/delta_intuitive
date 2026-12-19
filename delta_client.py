@@ -62,10 +62,16 @@ class DeltaClient:
         j = self._req("POST", "/v2/orders", body=body, auth=True)
         return j.get("result") if j.get("success") else None
 
-    def get_order(self, order_id: int):
-        j = self._req("GET", "/v2/orders", params={"id": str(order_id)}, auth=True)
-        res = j.get("result") if j.get("success") else None
-        return res[0] if isinstance(res, list) and res else res
+    def get_order(self, order_id: int, client_order_id: str | None = None):
+        j = self._req("GET", f"/v2/orders/{order_id}", auth=True)
+        if j.get("success") and isinstance(j.get("result"), dict):
+            return j["result"]
+        if client_order_id:
+            j2 = self._req("GET", f"/v2/orders/client_order_id/{client_order_id}", auth=True)
+            res = j2.get("result") if j2.get("success") else None
+            if isinstance(res, list) and res:
+                return res[0]
+        return None
 
     def cancel_order(self, order_id: int, product_id: int) -> bool:
         j = self._req("DELETE", "/v2/orders", body={"id": order_id, "product_id": product_id}, auth=True)
