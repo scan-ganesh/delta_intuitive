@@ -366,8 +366,9 @@ def _enter_trade(cfg: Config, client: DeltaClient, state_store: JsonStateStore, 
 
     body = abs(c - o)
     lo, hi = c * cfg.candle_min_pct / 100.0, c * cfg.candle_max_pct / 100.0
-    print(f"[entry] prev candle O={o:.2f} H={h:.2f} L={l:.2f} C={c:.2f} body={body:.2f} filter {lo:.2f}..{hi:.2f}")
+    
     if not (lo <= body <= hi):
+        print(f"[enter] candle body {body:.2f} not in range {lo:.2f}..{hi:.2f}")
         return "body_filter_fail"
 
     is_green = c > o
@@ -423,7 +424,7 @@ def _enter_trade(cfg: Config, client: DeltaClient, state_store: JsonStateStore, 
                     break
                 time.sleep(5)
             if fill_price is None:
-                #client.cancel_order(int(order["id"]), product_id)
+                client.cancel_order(int(order["id"]), product_id)
                 notify(f"ETH live: entry limit not filled in 40s, verify it manually {symbol}")
                 return "entry_not_filled"
             entry_price = fill_price
